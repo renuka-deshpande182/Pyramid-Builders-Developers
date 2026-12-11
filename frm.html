@@ -1,0 +1,90 @@
+<html>
+<head> 
+<style> 
+tr{color:rgb(139, 158, 28)} 
+a{text-decoration:none}; 
+
+td{font-size: 17;text-decoration: bold;} 
+</style>
+</head> 
+<script> 
+//code to validate name textbox 
+function tname_check(v){
+if(v==""){
+alert("name field can not be left blank"); 
+document.getElementById('tname').focus(); 
+}}
+//code to validate sname textbox 
+function tsname_check(v){ 
+if(v==""){ 
+alert("sname field can not be left blank"); 
+document.getElementById("tsname").focus(); 
+}}
+
+//<!code to validate mobile textbox> 
+function tmob_check(v){ 
+if(v.length!=10){ 
+alert( "the mobile no must be of 10 digits"); 
+document.getElementById('tmob').focus();
+}}
+//code to validate email textbox
+function email_check(v){ 
+
+var atpos =v.indexOf("@"); 
+var dotpos=v.indexOf(".");
+if (atpos==-1 || dotpos==-1){ 
+alert("Invalid Email Address"); 
+alert("Email address must contain @ and Symbols"); 
+document.getElementById("temail").focus(); 
+} 
+if (atpos< 1 || dotpos<atpos+2 || dotpos+2>=v.length){ 
+
+alert("Not a valid e-mail address"); 
+document.getElementById ("temail").focus(); 
+</script> 
+<body background="images\i1.jpg" link="white" alink="cyan" vlink="yellow">
+<!code to display menu links >
+<div style=" background-color:rgb(4, 40, 56); font-size:20;width:1600;"> 
+
+<table cellspacing=15>
+ <tr>
+<td><a href="home.html">Home</a> 
+<td><a href="frm.html">Flat Enquiry</a >
+<td><a href="available.html">Available Flats</a> 
+<td><a href="AboutUs.html">About Us</a> 
+<td><a href="contact.html">Contact Lis</a> 
+<td><a href="log1.html">Admin</a>
+</tr> 
+</table>  
+</div> 
+<!code to display honzontal lines > 
+<hr color="rgb(45,89,65)" size="4"> 
+<hr color="rgb(45,89,65)" size="4"> 
+<hr color="rgb(45,89,65)" size="4"> 
+<!code to display enquiry form > <center>
+<div style="width: 350; position; absolute; left:500px;top: 300px;"> 
+ 
+<form action="insertrec.php" method="post"> 
+<table bgcolor="rgb(76,86,56)" style="width:350;font-size: 17;"> 
+<caption style="font-size:18;background-color: rgb(224, 224, 63);"> 
+PYRAMID BUILERS & DEVELOPERS<br> 
+Flat Booking Enquiry form 
+</caption> 
+
+<tr>
+<td>Name<td> <input type=text name="tname" onblur="tname_check(this.value)"> 
+<tr>
+<td>Sname <td><input type="text" name="tsname" onblur="tsname_check (this.value )">
+<tr>
+<td>Mob No<td><input type="text" name="tmob" onblur="tmob_check(this.value)"> <tr>
+<td>E-mail <td><input type="email" name="temail" onblur="email_check(this.value)"><tr>
+<td>Apartment Name <td><input type="text" name="taprt"> <tr>
+<tr><td>Flat No. <td><input type="text" name="tfno"><tr> 
+<tr><td colspan=2><center> 
+<input style="foré-size: 16; color :black; background-color :rgb(107, 139, 161)" type="submit" value=" Submit"> 
+<input style="font-size:16; color :black ;background-color: rgb(184, 98, 98)" type="button": value="Cancel"> </center>
+</table> 
+</form> 
+</div> 
+</body>
+</html> 

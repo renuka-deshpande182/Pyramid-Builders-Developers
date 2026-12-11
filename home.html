@@ -1,0 +1,49 @@
+
+<html><head> 
+<style>a{text-decoration:none}; </style> 
+</head> 
+
+  
+<script>
+//code for changing the image at regular interval 
+        setInterval(function() { abc() }, 1000);
+        var i = 0;
+
+        function abc() {
+            i = i + 1;
+            if (i <= 5) {
+                document.getElementById("i1").src = "images/xyz" + i + ".jpeg";
+            } else {
+                i = 1;
+            }
+        }
+    </script>
+
+<body link="white" alink="cyan" vlink="yellow"> 
+<!_Code for displaying div for heading> 
+<div style="font-size: 40:color red (0,90,345);background-color:rgb(85,56,78);width: 1600;height:60;text-align:center"> 
+<!_code to display pyramid logo before heading > 
+<img src="images/logo.jpeg" width="125" height="75" border="1"> 
+
+ 
+<font color = yellow>PYRAMID BUILDERS & DEVELOPERS</div> 
+<!code to display menu links >
+<div style="background-color:rgb(134, 17, 95);font-size:20 ;width: 1600;"> 
+<table cellspacing=15> 
+<tr><td><a href="home.html">Home</a> 
+<td><a href="frm.html">Flat Enquiry</a> 
+<td><a href="available.html">Available Flats</a> 
+<td><a href="AboutUs.html">About Us</a>
+<td><a href="contact.html">Contact Us</a>  
+<td><a href="log1.html">Admin</a> </tr>
+</table> 
+</div> 
+<!code to display initial image > 
+<div style="width: 1600; height:5px"></div> 
+
+
+ 
+<div style="width: 1600;"> 
+<img id="i1" src="images/xyz1.jpeg" width="1600" height="600"> 
+</div> 
+</body></html> 
